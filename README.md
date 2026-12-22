@@ -47,3 +47,9 @@ The objective of this project is to use computer vision for detecting vehicles a
 
 ## Developed By
 B.Sc. Data Science Student
+
+
+## Demo Video
+
+[Click here to watch Car Colour Detection Demo](https://drive.google.com/file/d/1a4WtCWMOYxae05gEi2EO6WA6JuW9Nqbs/view?usp=sharing)
+
